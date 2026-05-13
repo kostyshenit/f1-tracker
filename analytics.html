@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аналітика - F1 Tracker</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            background-color: #15151e;
+            color: white;
+            font-family: sans-serif;
+            margin: 0;
+        }
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+        .widget-card {
+            background-color: #1c1c21;
+            border-radius: 10px;
+            border: 1px solid #333;
+            padding: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+        .stat-title {
+            font-size: 15px;
+            color: #a0a0a0;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 25px;
+            border-bottom: 1px solid #2a2a30;
+            padding-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .stat-row { margin-bottom: 20px; }
+        .stat-label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .bar-bg {
+            background-color: #2a2a30;
+            border-radius: 6px;
+            height: 10px;
+            width: 100%;
+            overflow: hidden;
+        }
+        .bar-fill {
+            height: 100%;
+            border-radius: 6px;
+            transition: width 1s ease-in-out;
+        }
+        .color-rb { background-color: #3671C6; }
+        .color-mclaren { background-color: #FF8000; }
+        .color-ferrari { background-color: #E8002D; }
+        .color-mercedes { background-color: #27F4D2; }
+
+        .h2h-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            background-color: #242429;
+            padding: 10px 15px;
+            border-radius: 8px;
+        }
+        .h2h-score { font-size: 20px; font-weight: 800; }
+        .h2h-name { font-size: 14px; width: 40%; }
+        .text-right { text-align: right; }
+        .text-left { text-align: left; }
+    </style>
+</head>
+<body>
+
+    <header class="header" style="background-color: #111; border-bottom: 2px solid #E8002D; padding: 0 50px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-direction: row-reverse; height: 80px; max-width: 1200px; margin: 0 auto;">
+            
+            <div class="logo" style="font-size: 24px; font-weight: 800; color: white; letter-spacing: 1px;">
+                <span style="color: #E8002D;">F1</span> TRACKER
+            </div>
+            
+            <nav class="main-nav">
+                <ul style="display: flex; list-style: none; margin: 0; padding: 0; gap: 40px;">
+                    <li><a href="index.html" style="color: white; text-decoration: none; font-size: 14px; text-transform: uppercase; font-weight: bold; letter-spacing: 1px; border-bottom: 2px solid transparent; padding-bottom: 5px;">Головна</a></li>
+                    <li><a href="calendar.html" style="color: white; text-decoration: none; font-size: 14px; text-transform: uppercase; font-weight: bold; letter-spacing: 1px; border-bottom: 2px solid transparent; padding-bottom: 5px;">Календар</a></li>
+                    <li><a href="standings.html" style="color: white; text-decoration: none; font-size: 14px; text-transform: uppercase; font-weight: bold; letter-spacing: 1px; border-bottom: 2px solid transparent; padding-bottom: 5px;">Таблиця</a></li>
+                    <!-- Аналітика активна (з підкресленням) -->
+                    <li><a href="analytics.html" class="active" style="color: white; text-decoration: none; font-size: 14px; text-transform: uppercase; font-weight: bold; letter-spacing: 1px; border-bottom: 2px solid #E8002D; padding-bottom: 5px;">Аналітика</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="analytics-section" style="padding: 80px 50px 40px 50px; background-color: #15151e;">
+            <div class="container">
+                <h2 class="section-title" style="text-align: center; text-transform: uppercase; margin-bottom: 40px; color: white;">Математичні шанси на титул</h2>
+                
+                <div class="analytics-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; align-items: stretch;">
+                    
+                    <div class="stat-card rb-card" style="display: flex; flex-direction: column; height: auto; min-height: 100%;">
+                        <img src="img/redbull_car.jpg" alt="Болід Red Bull" class="card-image" style="width: 100%; height: 230px; object-fit: cover; border-radius: 10px 10px 0 0;">
+                        
+                        <div class="card-body" style="padding: 25px; display: flex; flex-direction: column; flex-grow: 1;">
+                            <h3 style="margin-top: 0; text-transform: uppercase;">Шанси на титул: Max Verstappen</h3>
+                            
+                            <div class="probability-circle rb-circle" style="margin: 30px auto; text-align: center;">
+                                <span class="percentage" style="font-size: 28px; font-weight: bold; color: #3671C6;">78%</span>
+                            </div>
+                            
+                            <p class="stat-desc" style="margin-top: auto; margin-bottom: 0; font-size: 14px; color: #a0a0a0;">Математична ймовірність на основі поточного відриву та результатів кваліфікацій сезону.</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card fer-card" style="display: flex; flex-direction: column; height: auto; min-height: 100%;">
+                        <img src="img/ferrari_car.jpg" alt="Болід Ferrari" class="card-image" style="width: 100%; height: 230px; object-fit: cover; border-radius: 10px 10px 0 0;">
+                        
+                        <div class="card-body" style="padding: 25px; display: flex; flex-direction: column; flex-grow: 1;">
+                            <h3 style="margin-top: 0; text-transform: uppercase;">Найближчий переслідувач</h3>
+                            
+                            <div class="rival-info fer-info" style="margin: 30px 0; padding: 15px 20px; background: #15151e; border-left: 4px solid #E8002D; display: flex; justify-content: space-between; align-items: center; border-radius: 4px;">
+                                <span class="rival-name" style="font-weight: bold; font-size: 16px; color: white;">Charles Leclerc</span>
+                                <span class="rival-gap" style="color: #E8002D; font-weight: bold;">-21 очко</span>
+                            </div>
+                            
+                            <p class="stat-desc" style="margin-top: auto; margin-bottom: 0; font-size: 14px; color: #a0a0a0;">Щоб обійти лідера, Шарлю необхідно фінішувати в середньому на 2 позиції вище в наступних 5 гонках.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="analytics-section" style="padding: 0px 50px 80px 50px; background-color: #15151e;">
+            <div class="container">
+                <h2 class="section-title" style="text-align: center; text-transform: uppercase; margin-bottom: 30px; color: white;">Командні показники</h2>
+                
+                <div class="dashboard-grid">
+                    <div class="widget-card">
+                        <div class="stat-title">
+                            <span>Ефективність (Очки)</span>
+                            <span style="font-size: 12px; color: #555;">Топ-4</span>
+                        </div>
+                        <div class="stat-row">
+                            <div class="stat-label"><span>Макс Ферстаппен</span> <span>88%</span></div>
+                            <div class="bar-bg"><div class="bar-fill color-rb" style="width: 88%;"></div></div>
+                        </div>
+                        <div class="stat-row">
+                            <div class="stat-label"><span>Ландо Норріс</span> <span>74%</span></div>
+                            <div class="bar-bg"><div class="bar-fill color-mclaren" style="width: 74%;"></div></div>
+                        </div>
+                        <div class="stat-row">
+                            <div class="stat-label"><span>Шарль Леклер</span> <span>69%</span></div>
+                            <div class="bar-bg"><div class="bar-fill color-ferrari" style="width: 69%;"></div></div>
+                        </div>
+                        <div class="stat-row">
+                            <div class="stat-label"><span>Джордж Расселл</span> <span>62%</span></div>
+                            <div class="bar-bg"><div class="bar-fill color-mercedes" style="width: 62%;"></div></div>
+                        </div>
+                    </div>
+
+                    <div class="widget-card">
+                        <div class="stat-title">
+                            <span>Кваліфікації (Напарники)</span>
+                            <span style="font-size: 12px; color: #555;">Рахунок</span>
+                        </div>
+                        <div class="h2h-row">
+                            <div class="h2h-name text-left" style="color: #E8002D;">Ш. Леклер</div>
+                            <div class="h2h-score">7 <span style="color: #555; font-size: 16px;">-</span> 5</div>
+                            <div class="h2h-name text-right" style="color: #E8002D;">Л. Гамільтон</div>
+                        </div>
+                        <div class="h2h-row">
+                            <div class="h2h-name text-left" style="color: #3671C6;">М. Ферстаппен</div>
+                            <div class="h2h-score">9 <span style="color: #555; font-size: 16px;">-</span> 2</div>
+                            <div class="h2h-name text-right" style="color: #3671C6;">Ю. Цунода</div>
+                        </div>
+                        <div class="h2h-row">
+                            <div class="h2h-name text-left" style="color: #FF8000;">Л. Норріс</div>
+                            <div class="h2h-score">6 <span style="color: #555; font-size: 16px;">-</span> 6</div>
+                            <div class="h2h-name text-right" style="color: #FF8000;">О. Піастрі</div>
+                        </div>
+                    </div>
+
+                    <div class="widget-card">
+                        <div class="stat-title">
+                            <span>Найшвидші піт-стопи</span>
+                            <span style="font-size: 12px; color: #555;">Середній час</span>
+                        </div>
+                        <div class="stat-row">
+                            <div class="stat-label"><span>Red Bull Racing</span> <span>2.14s</span></div>
+                            <div class="bar-bg"><div class="bar-fill color-rb" style="width: 95%;"></div></div>
+                        </div>
+                        <div class="stat-row">
+                            <div class="stat-label"><span>McLaren F1 Team</span> <span>2.31s</span></div>
+                            <div class="bar-bg"><div class="bar-fill color-mclaren" style="width: 80%;"></div></div>
+                        </div>
+                        <div class="stat-row">
+                            <div class="stat-label"><span>Scuderia Ferrari</span> <span>2.45s</span></div>
+                            <div class="bar-bg"><div class="bar-fill color-ferrari" style="width: 70%;"></div></div>
+                        </div>
+                        <div class="stat-row">
+                            <div class="stat-label"><span>Mercedes-AMG</span> <span>2.58s</span></div>
+                            <div class="bar-bg"><div class="bar-fill color-mercedes" style="width: 60%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="padding: 30px; text-align: center; color: #555; font-size: 14px; border-top: 1px solid #2a2a30; background-color: #111;">
+        <p>&copy; 2026 F1 Tracker. Всі права захищені.</p>
+    </footer>
+
+</body>
+</html>

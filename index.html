@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 Analytics Tracker 2026</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header" style="background-color: #111; border-bottom: 2px solid #E8002D; padding: 0 50px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-direction: row-reverse; height: 80px; max-width: 1200px; margin: 0 auto;">
+            
+            <div class="logo" style="font-size: 24px; font-weight: 800; color: white; letter-spacing: 1px;">
+                <span style="color: #E8002D;">F1</span> TRACKER
+            </div>
+            
+            <nav class="main-nav">
+                <ul style="display: flex; list-style: none; margin: 0; padding: 0; gap: 40px;">
+                    <li><a href="index.html" class="active" style="color: white; text-decoration: none; font-size: 14px; text-transform: uppercase; font-weight: bold; letter-spacing: 1px; border-bottom: 2px solid #E8002D; padding-bottom: 5px;">Головна</a></li>
+                    <li><a href="calendar.html" style="color: white; text-decoration: none; font-size: 14px; text-transform: uppercase; font-weight: bold; letter-spacing: 1px; border-bottom: 2px solid transparent; padding-bottom: 5px;">Календар</a></li>
+                    <li><a href="standings.html" style="color: white; text-decoration: none; font-size: 14px; text-transform: uppercase; font-weight: bold; letter-spacing: 1px; border-bottom: 2px solid transparent; padding-bottom: 5px;">Таблиця</a></li>
+                    <li><a href="analytics.html" style="color: white; text-decoration: none; font-size: 14px; text-transform: uppercase; font-weight: bold; letter-spacing: 1px; border-bottom: 2px solid transparent; padding-bottom: 5px;">Аналітика</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section" style="padding: 100px 50px; text-align: center; background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('img/track.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+            <div class="container">
+                <h1 style="font-size: 64px; font-weight: 900; margin-bottom: 20px; text-transform: uppercase;">ВІТАЄМО НА F1 TRACKER</h1>
+                <p style="font-size: 20px; color: var(--text-muted); max-width: 800px; margin: 0 auto 40px auto;">Твоє головне джерело аналітики, результатів та свіжих новин зі світу Формули-1.</p>
+                <a href="calendar.html" class="btn-f1" style="background-color: var(--f1-red); color: white; padding: 15px 30px; text-decoration: none; font-weight: 700; text-transform: uppercase; border-radius: 4px;">ДИВИТИСЬ КАЛЕНДАР</a>
+            </div>
+        </section>
+
+        <section class="news-section" style="padding: 60px 50px;">
+            <div class="container">
+                <h2 class="section-title" style="margin-bottom: 40px; text-align: center;">ОСТАННІ НОВИНИ</h2>
+                
+                <div class="main-news-card">
+                    <!-- Фото: Головна новина -->
+                    <img src="img/main.jpg" alt="Гран-Прі Іспанії" class="hero-img">
+                    <div class="news-content">
+                        <span class="news-category">НОВИНИ</span>
+                        <h2>Гран-Прі Іспанії: Чи зможе Ferrari зупинити Red Bull?</h2>
+                        <p>Аналіз темпу на основі поточного відриву та результатів кваліфікацій сезону.</p>
+                    </div>
+                </div>
+
+                <div class="news-grid" style="margin-top: 30px;">
+                    <div class="small-news-card">
+                        <img src="img/mclaren.jpg" alt="McLaren F1" class="small-img">
+                        <div class="small-news-body">
+                            <span class="news-category">ТЕХНОЛОГІЇ</span>
+                            <h3>Нові антикрила McLaren: секрет швидкості</h3>
+                        </div>
+                    </div>
+                    <div class="small-news-card">
+                        <img src="img/max.jpg" alt="Max Verstappen" class="small-img">
+                        <div class="small-news-body">
+                            <span class="news-category">РИНОК ПІЛОТІВ</span>
+                            <h3>Макс Ферстаппен про чутки щодо Mercedes</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="padding: 30px; text-align: center; color: #555; font-size: 14px; background-color: #111; border-top: 1px solid #2a2a30;">
+        <p>&copy; 2026 F1 Tracker. Всі права захищені.</p>
+    </footer>
+
+</body>
+</html>

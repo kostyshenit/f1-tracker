@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Таблиця - F1 Tracker</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header" style="background-color: #111; border-bottom: 2px solid #E8002D; padding: 0 50px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-direction: row-reverse; height: 80px; max-width: 1200px; margin: 0 auto;">
+            
+            <div class="logo" style="font-size: 24px; font-weight: 800; color: white; letter-spacing: 1px;">
+                <span style="color: #E8002D;">F1</span> TRACKER
+            </div>
+            
+            <nav class="main-nav">
+                <ul style="display: flex; list-style: none; margin: 0; padding: 0; gap: 40px;">
+                    <li><a href="index.html" style="color: white; text-decoration: none; font-size: 14px; text-transform: uppercase; font-weight: bold; letter-spacing: 1px; border-bottom: 2px solid transparent; padding-bottom: 5px;">Головна</a></li>
+                    <li><a href="calendar.html" style="color: white; text-decoration: none; font-size: 14px; text-transform: uppercase; font-weight: bold; letter-spacing: 1px; border-bottom: 2px solid transparent; padding-bottom: 5px;">Календар</a></li>
+                    <li><a href="standings.html" class="active" style="color: white; text-decoration: none; font-size: 14px; text-transform: uppercase; font-weight: bold; letter-spacing: 1px; border-bottom: 2px solid #E8002D; padding-bottom: 5px;">Таблиця</a></li>
+                    <li><a href="analytics.html" style="color: white; text-decoration: none; font-size: 14px; text-transform: uppercase; font-weight: bold; letter-spacing: 1px; border-bottom: 2px solid transparent; padding-bottom: 5px;">Аналітика</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="standings-section">
+            <div class="container">
+                <h2 class="section-title">Особистий залік пілотів 2026</h2>
+                <div class="table-responsive">
+                    <table class="f1-table">
+                        <thead>
+                            <tr>
+                                <th>Поз</th>
+                                <th>Пілот</th>
+                                <th>Команда</th>
+                                <th>Очки</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="leader-row">
+                    <td>1</td>
+                    <td class="driver-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/drivers/M/MAXVER01_Max_Verstappen/maxver01.png.transform/2col-retina/image.png" class="driver-mini-img">
+                        <strong>Max Verstappen</strong>
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/red-bull-racing.png.transform/2col-retina/image.png" class="team-logo-mini">
+                        Oracle Red Bull Racing
+                    </td>
+                    <td><strong>214</strong></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td class="driver-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/drivers/C/CHALEC01_Charles_Leclerc/chalec01.png.transform/2col-retina/image.png" class="driver-mini-img">
+                        Charles Leclerc
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/ferrari.png.transform/2col-retina/image.png" class="team-logo-mini">
+                        Scuderia Ferrari
+                    </td>
+                    <td>168</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td class="driver-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/drivers/L/LANNOR01_Lando_Norris/lannor01.png.transform/2col-retina/image.png" class="driver-mini-img">
+                        Lando Norris
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/mclaren.png.transform/2col-retina/image.png" class="team-logo-mini">
+                        McLaren F1 Team
+                    </td>
+                    <td>110</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td class="driver-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/drivers/L/LEWHAM01_Lewis_Hamilton/lewham01.png.transform/2col-retina/image.png" class="driver-mini-img">
+                        Lewis Hamilton
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/ferrari.png.transform/2col-retina/image.png" class="team-logo-mini">
+                        Scuderia Ferrari
+                    </td>
+                    <td>95</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td class="driver-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/drivers/O/OSCPIA01_Oscar_Piastri/oscpia01.png.transform/2col-retina/image.png" class="driver-mini-img">
+                        Oscar Piastri
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/mclaren.png.transform/2col-retina/image.png" class="team-logo-mini">
+                        McLaren F1 Team
+                    </td>
+                    <td>85</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td class="driver-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/drivers/G/GEORUS01_George_Russell/georus01.png.transform/2col-retina/image.png" class="driver-mini-img" alt="George Russell">
+                        Джордж Расселл
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/mercedes.png.transform/2col-retina/image.png" class="team-logo-mini" alt="Mercedes">
+                        Mercedes-AMG PETRONAS
+                    </td>
+                    <td>60</td>
+                </tr>
+
+                <tr>
+                    <td>7</td>
+                    <td class="driver-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/drivers/Y/YUKTSU01_Yuki_Tsunoda/yuktsu01.png.transform/2col-retina/image.png" class="driver-mini-img" alt="Yuki Tsunoda">
+                        Юкі Цунода
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/red-bull-racing.png.transform/2col-retina/image.png" class="team-logo-mini" alt="Red Bull">
+                        Oracle Red Bull Racing
+                    </td>
+                    <td>54</td>
+                </tr>
+
+                <tr>
+                    <td>8</td>
+                    <td class="driver-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/drivers/F/FERALO01_Fernando_Alonso/feralo01.png.transform/2col-retina/image.png" class="driver-mini-img" alt="Fernando Alonso">
+                        Фернандо Алонсо
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/aston-martin.png.transform/2col-retina/image.png" class="team-logo-mini" alt="Aston Martin">
+                        Aston Martin Aramco
+                    </td>
+                    <td>49</td>
+                </tr>
+
+                <tr>
+                    <td>9</td>
+                    <td class="driver-cell">
+                        <img src="https://ui-avatars.com/api/?name=Kimi+Antonelli&background=27F4D2&color=000&rounded=true" class="driver-mini-img" alt="Kimi Antonelli">
+                        Кімі Антонеллі
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/mercedes.png.transform/2col-retina/image.png" class="team-logo-mini" alt="Mercedes">
+                        Mercedes-AMG PETRONAS
+                    </td>
+                    <td>44</td>
+                </tr>
+
+                <tr>
+                    <td>10</td>
+                    <td class="driver-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/drivers/C/CARSAI01_Carlos_Sainz/carsai01.png.transform/2col-retina/image.png" class="driver-mini-img" alt="Carlos Sainz">
+                        Карлос Сайнс
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/williams.png.transform/2col-retina/image.png" class="team-logo-mini" alt="Williams">
+                        Williams Racing
+                    </td>
+                    <td>35</td>
+                </tr>
+
+                <tr>
+                    <td>11</td>
+                    <td class="driver-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/drivers/L/LANSTR01_Lance_Stroll/lanstr01.png.transform/2col-retina/image.png" class="driver-mini-img" alt="Lance Stroll">
+                        Ленс Стролл
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/aston-martin.png.transform/2col-retina/image.png" class="team-logo-mini" alt="Aston Martin">
+                        Aston Martin Aramco
+                    </td>
+                    <td>29</td>
+                </tr>
+
+                <tr>
+                    <td>12</td>
+                    <td class="driver-cell">
+                        <img src="https://ui-avatars.com/api/?name=Liam+Lawson&background=6692FF&color=fff&rounded=true" class="driver-mini-img" alt="Liam Lawson">
+                        Ліам Лоусон
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/rb.png.transform/2col-retina/image.png" class="team-logo-mini" alt="VCARB">
+                        Visa Cash App RB
+                    </td>
+                    <td>28</td>
+                </tr>
+
+                <tr>
+                    <td>13</td>
+                    <td class="driver-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/drivers/A/ALEALB01_Alexander_Albon/alealb01.png.transform/2col-retina/image.png" class="driver-mini-img" alt="Alex Albon">
+                        Александр Албон
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/williams.png.transform/2col-retina/image.png" class="team-logo-mini" alt="Williams">
+                        Williams Racing
+                    </td>
+                    <td>26</td>
+                </tr>
+
+                <tr>
+                    <td>14</td>
+                    <td class="driver-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/drivers/E/ESTOCO01_Esteban_Ocon/estoco01.png.transform/2col-retina/image.png" class="driver-mini-img" alt="Esteban Ocon">
+                        Естебан Окон
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/haas.png.transform/2col-retina/image.png" class="team-logo-mini" alt="Haas">
+                        MoneyGram Haas F1 Team
+                    </td>
+                    <td>18</td>
+                </tr>
+
+                <tr>
+                    <td>15</td>
+                    <td class="driver-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/drivers/N/NICHUL01_Nico_Hulkenberg/nichul01.png.transform/2col-retina/image.png" class="driver-mini-img" alt="Nico Hülkenberg">
+                        Ніко Хюлькенберг
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/kick-sauber.png.transform/2col-retina/image.png" class="team-logo-mini" alt="Audi">
+                        Audi F1 Team
+                    </td>
+                    <td>14</td>
+                </tr>
+
+                <tr>
+                    <td>16</td>
+                    <td class="driver-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/drivers/O/OLIBEA01_Oliver_Bearman/olibea01.png.transform/2col-retina/image.png" class="driver-mini-img" alt="Oliver Bearman">
+                        Олівер Берман
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/haas.png.transform/2col-retina/image.png" class="team-logo-mini" alt="Haas">
+                        MoneyGram Haas F1 Team
+                    </td>
+                    <td>12</td>
+                </tr>
+
+                <tr>
+                    <td>17</td>
+                    <td class="driver-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/drivers/P/PIEGAS01_Pierre_Gasly/piegas01.png.transform/2col-retina/image.png" class="driver-mini-img" alt="Pierre Gasly">
+                        П'єр Гаслі
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/alpine.png.transform/2col-retina/image.png" class="team-logo-mini" alt="Alpine">
+                        BWT Alpine F1 Team
+                    </td>
+                    <td>8</td>
+                </tr>
+
+                <tr>
+                    <td>18</td>
+                    <td class="driver-cell">
+                        <img src="https://ui-avatars.com/api/?name=Isack+Hadjar&background=6692FF&color=fff&rounded=true" class="driver-mini-img" alt="Isack Hadjar">
+                        Ісак Хаджар
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/rb.png.transform/2col-retina/image.png" class="team-logo-mini" alt="VCARB">
+                        Visa Cash App RB
+                    </td>
+                    <td>6</td>
+                </tr>
+
+                <tr>
+                    <td>19</td>
+                    <td class="driver-cell">
+                        <img src="https://ui-avatars.com/api/?name=Jack+Doohan&background=FF87BC&color=fff&rounded=true" class="driver-mini-img" alt="Jack Doohan">
+                        Джек Дуен
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/alpine.png.transform/2col-retina/image.png" class="team-logo-mini" alt="Alpine">
+                        BWT Alpine F1 Team
+                    </td>
+                    <td>4</td>
+                </tr>
+
+                <tr>
+                    <td>20</td>
+                    <td class="driver-cell">
+                        <img src="https://ui-avatars.com/api/?name=Gabriel+Bortoleto&background=E20514&color=fff&rounded=true" class="driver-mini-img" alt="Gabriel Bortoleto">
+                        Габріель Бортолето
+                    </td>
+                    <td class="team-cell">
+                        <img src="https://media.formula1.com/content/dam/fom-website/teams/2024/kick-sauber.png.transform/2col-retina/image.png" class="team-logo-mini" alt="Audi">
+                        Audi F1 Team
+                    </td>
+                    <td>0</td>
+                </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+        <section class="standings-section" style="padding: 0 50px 60px 50px;">
+            <div class="container">
+                <h2 class="section-title" style="margin-bottom: 30px; text-align: center; text-transform: uppercase;">Кубок Конструкторів 2026</h2>
+                
+                <div class="table-responsive">
+                    <table class="f1-table">
+                        <thead>
+                            <tr>
+                                <th>Місце</th>
+                                <th>Команда</th>
+                                <th>Очки</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="leader-row">
+                                <td>1</td>
+                                <td class="team-cell">
+                                    <span style="display: inline-block; width: 4px; height: 18px; background-color: #3671C6; margin-right: 15px; vertical-align: middle;"></span>
+                                    <img src="img/redbull.png" style="width: 35px; height: 35px; object-fit: contain; margin-right: 15px; vertical-align: middle;" alt="Red Bull">
+                                    <strong>Oracle Red Bull Racing</strong>
+                                </td>
+                                <td><strong>355</strong></td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td class="team-cell">
+                                    <span style="display: inline-block; width: 4px; height: 18px; background-color: #E8002D; margin-right: 15px; vertical-align: middle;"></span>
+                                    <img src="img/ferrari.png" style="width: 35px; height: 35px; object-fit: contain; margin-right: 15px; vertical-align: middle;" alt="Ferrari">
+                                    <strong>Scuderia Ferrari</strong>
+                                </td>
+                                <td>346</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td class="team-cell">
+                                    <span style="display: inline-block; width: 4px; height: 18px; background-color: #FF8000; margin-right: 15px; vertical-align: middle;"></span>
+                                    <img src="img/mclaren.png" style="width: 35px; height: 35px; object-fit: contain; margin-right: 15px; vertical-align: middle;" alt="McLaren">
+                                    <strong>McLaren Formula 1 Team</strong>
+                                </td>
+                                <td>195</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td class="team-cell">
+                                    <span style="display: inline-block; width: 4px; height: 18px; background-color: #27F4D2; margin-right: 15px; vertical-align: middle;"></span>
+                                    <img src="img/mercedes.png" style="width: 35px; height: 35px; object-fit: contain; margin-right: 15px; vertical-align: middle;" alt="Mercedes">
+                                    <strong>Mercedes-AMG PETRONAS</strong>
+                                </td>
+                                <td>144</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td class="team-cell">
+                                    <span style="display: inline-block; width: 4px; height: 18px; background-color: #229971; margin-right: 15px; vertical-align: middle;"></span>
+                                    <img src="img/astonmartin.png" style="width: 35px; height: 35px; object-fit: contain; margin-right: 15px; vertical-align: middle;" alt="Aston Martin">
+                                    <strong>Aston Martin Aramco</strong>
+                                </td>
+                                <td>76</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td class="team-cell">
+                                    <span style="display: inline-block; width: 4px; height: 18px; background-color: #6692FF; margin-right: 15px; vertical-align: middle;"></span>
+                                    <img src="img/vcarb.png" style="width: 35px; height: 35px; object-fit: contain; margin-right: 15px; vertical-align: middle;" alt="VCARB">
+                                    <strong>Visa Cash App RB</strong>
+                                </td>
+                                <td>54</td>
+                            </tr>
+                            <tr>
+                                <td>7</td>
+                                <td class="team-cell">
+                                    <span style="display: inline-block; width: 4px; height: 18px; background-color: #B6BABD; margin-right: 15px; vertical-align: middle;"></span>
+                                    <img src="img/haas.png" style="width: 35px; height: 35px; object-fit: contain; margin-right: 15px; vertical-align: middle;" alt="Haas">
+                                    <strong>MoneyGram Haas F1 Team</strong>
+                                </td>
+                                <td>53</td>
+                            </tr>
+                            <tr>
+                                <td>8</td>
+                                <td class="team-cell">
+                                    <span style="display: inline-block; width: 4px; height: 18px; background-color: #64C4FF; margin-right: 15px; vertical-align: middle;"></span>
+                                    <img src="img/williams.png" style="width: 35px; height: 35px; object-fit: contain; margin-right: 15px; vertical-align: middle;" alt="Williams">
+                                    <strong>Williams Racing</strong>
+                                </td>
+                                <td>50</td>
+                            </tr>
+                            <tr>
+                                <td>9</td>
+                                <td class="team-cell">
+                                    <span style="display: inline-block; width: 4px; height: 18px; background-color: #FF87BC; margin-right: 15px; vertical-align: middle;"></span>
+                                    <img src="img/alpine.png" style="width: 35px; height: 35px; object-fit: contain; margin-right: 15px; vertical-align: middle;" alt="Alpine">
+                                    <strong>BWT Alpine F1 Team</strong>
+                                </td>
+                                <td>27</td>
+                            </tr>
+                            <tr>
+                                <td>10</td>
+                                <td class="team-cell">
+                                    <span style="display: inline-block; width: 4px; height: 18px; background-color: #E20514; margin-right: 15px; vertical-align: middle;"></span>
+                                    <img src="img/audi.png" style="width: 35px; height: 35px; object-fit: contain; margin-right: 15px; vertical-align: middle;" alt="Audi">
+                                    <strong>Audi F1 Team</strong>
+                                </td>
+                                <td>14</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer style="padding: 30px; text-align: center; color: #555; font-size: 14px; background-color: #111; border-top: 1px solid #2a2a30;">
+        <p>&copy; 2026 F1 Tracker. Всі права захищені.</p>
+    </footer>
+</body>
+</html>

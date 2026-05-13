@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Календар - F1 Tracker</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .calendar-table-wrapper {
+            background-color: #1c1c21;
+            border-radius: 10px;
+            border: 1px solid #333;
+            overflow: hidden;
+            margin-top: 30px;
+        }
+        .cal-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+        .cal-table th, .cal-table td {
+            padding: 15px 20px;
+            border-bottom: 1px solid #2a2a30;
+            color: white;
+        }
+        .cal-table th {
+            background-color: #111;
+            color: #a0a0a0;
+            text-transform: uppercase;
+            font-size: 13px;
+            letter-spacing: 1px;
+        }
+        .cal-table tr:hover {
+            background-color: #242429;
+        }
+        .round-num {
+            color: #E8002D;
+            font-weight: 800;
+            font-size: 16px;
+        }
+        .cal-gp-name {
+            font-weight: bold;
+            font-size: 16px;
+            display: block;
+        }
+        .cal-track-name {
+            color: #a0a0a0;
+            font-size: 13px;
+        }
+        .status-badge {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .status-done { background-color: #2a2a30; color: #777; }
+        .status-next { background-color: #E8002D; color: white; animation: pulse 2s infinite; }
+        .status-upcoming { background-color: #333; color: #ccc; }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(232, 0, 45, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(232, 0, 45, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(232, 0, 45, 0); }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header" style="background-color: #111; border-bottom: 2px solid #E8002D; padding: 0 50px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; width: 100%; height: 80px; max-width: 1200px; margin: 0 auto;">
+            <nav class="main-nav" style="margin: 0; padding: 0;">
+                <ul style="display: flex; align-items: center; list-style: none; margin: 0; padding: 0; gap: 40px;">
+                    <li><a href="index.html" style="color: white; text-decoration: none; font-size: 14px; text-transform: uppercase; font-weight: bold; letter-spacing: 1px; padding-bottom: 5px; border-bottom: 2px solid transparent; display: inline-block; transition: none;">Головна</a></li>
+                    <li><a href="calendar.html" class="active" style="color: white; text-decoration: none; font-size: 14px; text-transform: uppercase; font-weight: bold; letter-spacing: 1px; padding-bottom: 5px; border-bottom: 2px solid #E8002D; display: inline-block; transition: none;">Календар</a></li>
+                    <li><a href="standings.html" style="color: white; text-decoration: none; font-size: 14px; text-transform: uppercase; font-weight: bold; letter-spacing: 1px; padding-bottom: 5px; border-bottom: 2px solid transparent; display: inline-block; transition: none;">Таблиця</a></li>
+                    <li><a href="analytics.html" style="color: white; text-decoration: none; font-size: 14px; text-transform: uppercase; font-weight: bold; letter-spacing: 1px; padding-bottom: 5px; border-bottom: 2px solid transparent; display: inline-block; transition: none;">Аналітика</a></li>
+                </ul>
+            </nav>
+            <div class="logo" style="font-size: 24px; font-weight: 900; color: white; letter-spacing: 1px; margin: 0; padding: 0;">
+                <span style="color: #E8002D;">F1</span> TRACKER
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="full-schedule" class="schedule-section" style="padding: 80px 50px 40px 50px; background-color: #15151e;">
+            <div class="container">
+                <h2 class="section-title" style="color: white;">Календар сезону 2026</h2>
+                <p style="text-align: center; color: #a0a0a0; margin-bottom: 40px;">Повний список етапів чемпіонату світу</p>
+                
+                <div class="calendar-table-wrapper">
+                    <table class="cal-table">
+                        <thead>
+                            <tr>
+                                <th>Етап</th>
+                                <th>Дати</th>
+                                <th>Гран-прі та Траса</th>
+                                <th style="text-align: right;">Статус</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="round-num">01</td>
+                                <td>28 Лют - 02 Бер</td>
+                                <td>
+                                    <span class="cal-gp-name">Гран-прі Бахрейну</span>
+                                    <span class="cal-track-name">Міжнародний автодром Бахрейну, Сахір</span>
+                                </td>
+                                <td style="text-align: right;"><span class="status-badge status-done">Завершено</span></td>
+                            </tr>
+                            <tr>
+                                <td class="round-num">02</td>
+                                <td>07-09 Березня</td>
+                                <td>
+                                    <span class="cal-gp-name">Гран-прі Саудівської Аравії</span>
+                                    <span class="cal-track-name">Траса Корніш, Джидда</span>
+                                </td>
+                                <td style="text-align: right;"><span class="status-badge status-done">Завершено</span></td>
+                            </tr>
+                            <tr>
+                                <td class="round-num">03</td>
+                                <td>22-24 Березня</td>
+                                <td>
+                                    <span class="cal-gp-name">Гран-прі Австралії</span>
+                                    <span class="cal-track-name">Альберт-Парк, Мельбурн</span>
+                                </td>
+                                <td style="text-align: right;"><span class="status-badge status-done">Завершено</span></td>
+                            </tr>
+                            <tr>
+                                <td class="round-num">04</td>
+                                <td>05-07 Квітня</td>
+                                <td>
+                                    <span class="cal-gp-name">Гран-прі Японії</span>
+                                    <span class="cal-track-name">Сузука</span>
+                                </td>
+                                <td style="text-align: right;"><span class="status-badge status-done">Завершено</span></td>
+                            </tr>
+                            <tr>
+                                <td class="round-num">05</td>
+                                <td>19-21 Квітня</td>
+                                <td>
+                                    <span class="cal-gp-name">Гран-прі Китаю</span>
+                                    <span class="cal-track-name">Міжнародний автодром Шанхая</span>
+                                </td>
+                                <td style="text-align: right;"><span class="status-badge status-done">Завершено</span></td>
+                            </tr>
+                            <tr>
+                                <td class="round-num">06</td>
+                                <td>03-05 Травня</td>
+                                <td>
+                                    <span class="cal-gp-name">Гран-прі Маямі</span>
+                                    <span class="cal-track-name">Міжнародний автодром Маямі</span>
+                                </td>
+                                <td style="text-align: right;"><span class="status-badge status-done">Завершено</span></td>
+                            </tr>
+                            <tr>
+                                <td class="round-num">07</td>
+                                <td>17-19 Травня</td>
+                                <td>
+                                    <span class="cal-gp-name">Гран-прі Емілії-Романьї</span>
+                                    <span class="cal-track-name">Імола</span>
+                                </td>
+                                <td style="text-align: right;"><span class="status-badge status-done">Завершено</span></td>
+                            </tr>
+                            <tr>
+                                <td class="round-num">08</td>
+                                <td>24-26 Травня</td>
+                                <td>
+                                    <span class="cal-gp-name">Гран-прі Монако</span>
+                                    <span class="cal-track-name">Траса Монако, Монте-Карло</span>
+                                </td>
+                                <td style="text-align: right;"><span class="status-badge status-done">Завершено</span></td>
+                            </tr>
+                            <tr>
+                                <td class="round-num">09</td>
+                                <td>07-09 Червня</td>
+                                <td>
+                                    <span class="cal-gp-name">Гран-прі Канади</span>
+                                    <span class="cal-track-name">Автодром Жиля Вільньова, Монреаль</span>
+                                </td>
+                                <td style="text-align: right;"><span class="status-badge status-done">Завершено</span></td>
+                            </tr>
+
+                            <tr style="background-color: rgba(232, 0, 45, 0.1);">
+                                <td class="round-num">10</td>
+                                <td>21-23 Червня</td>
+                                <td>
+                                    <span class="cal-gp-name" style="color: white;">Гран-прі Іспанії</span>
+                                    <span class="cal-track-name">Барселона-Каталунья</span>
+                                </td>
+                                <td style="text-align: right;"><span class="status-badge status-next">Наступна</span></td>
+                            </tr>
+
+                            <tr>
+                                <td class="round-num" style="color: #555;">11</td>
+                                <td>28 Чер - 30 Чер</td>
+                                <td>
+                                    <span class="cal-gp-name">Гран-прі Австрії</span>
+                                    <span class="cal-track-name">Ред Булл Ринг, Шпільберг</span>
+                                </td>
+                                <td style="text-align: right;"><span class="status-badge status-upcoming">Очікується</span></td>
+                            </tr>
+                            <tr>
+                                <td class="round-num" style="color: #555;">12</td>
+                                <td>03-05 Липня</td>
+                                <td>
+                                    <span class="cal-gp-name">Гран-прі Великої Британії</span>
+                                    <span class="cal-track-name">Сільверстоун</span>
+                                </td>
+                                <td style="text-align: right;"><span class="status-badge status-upcoming">Очікується</span></td>
+                            </tr>
+                            <tr>
+                                <td class="round-num" style="color: #555;">13</td>
+                                <td>24-26 Липня</td>
+                                <td>
+                                    <span class="cal-gp-name">Гран-прі Бельгії</span>
+                                    <span class="cal-track-name">Спа-Франкоршам</span>
+                                </td>
+                                <td style="text-align: right;"><span class="status-badge status-upcoming">Очікується</span></td>
+                            </tr>
+                            </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="upcoming" class="schedule-section" style="padding: 40px 50px 80px 50px; background-color: #15151e;">
+            <div class="container">
+                <h2 class="section-title" style="color: white;">Календар найближчих гонок</h2>
+                
+                <div class="race-grid">
+                    <article class="race-card" style="border-top: 4px solid #E8002D;">
+                        <div class="race-date">21-23 Червня</div>
+                        <h3 class="race-name" style="color: white;">Гран-прі Іспанії</h3>
+                        <p class="race-track" style="color: #a0a0a0;">Барселона</p>
+                    </article>
+
+                    <article class="race-card">
+                        <div class="race-date">03-05 Липня</div>
+                        <h3 class="race-name" style="color: white;">Гран-прі Великої Британії</h3>
+                        <p class="race-track" style="color: #a0a0a0;">Сільверстоун</p>
+                    </article>
+                    <article class="race-card">
+                        <div class="race-date">24-26 Липня</div>
+                        <h3 class="race-name" style="color: white;">Гран-прі Бельгії</h3>
+                        <p class="race-track" style="color: #a0a0a0;">Спа-Франкоршам</p>
+                    </article>
+
+                    <article class="race-card">
+                        <div class="race-date">28-30 Серпня</div>
+                        <h3 class="race-name" style="color: white;">Гран-прі Нідерландів</h3>
+                        <p class="race-track" style="color: #a0a0a0;">Зандворт</p>
+                    </article>
+
+                    <article class="race-card">
+                        <div class="race-date">04-06 Вересня</div>
+                        <h3 class="race-name" style="color: white;">Гран-прі Італії</h3>
+                        <p class="race-track" style="color: #a0a0a0;">Монца</p>
+                    </article>
+                    <article class="race-card">
+                        <div class="race-date">18-20 Вересня</div>
+                        <h3 class="race-name" style="color: white;">Гран-прі Сінгапуру</h3>
+                        <p class="race-track" style="color: #a0a0a0;">Маріна Бей</p>
+                    </article>
+
+                    <article class="race-card">
+                        <div class="race-date">16-18 Жовтня</div>
+                        <h3 class="race-name" style="color: white;">Гран-прі США</h3>
+                        <p class="race-track" style="color: #a0a0a0;">Остін</p>
+                    </article>
+
+                    <article class="race-card">
+                        <div class="race-date">30 Жовтня - 01 Листопада</div>
+                        <h3 class="race-name" style="color: white;">Гран-прі Бразилії</h3>
+                        <p class="race-track" style="color: #a0a0a0;">Сан-Паулу</p>
+                    </article>
+                    <article class="race-card">
+                        <div class="race-date">20-22 Листопада</div>
+                        <h3 class="race-name" style="color: white;">Гран-прі Лас-Вегаса</h3>
+                        <p class="race-track" style="color: #a0a0a0;">Лас-Вегас</p>
+                    </article>
+
+                    <article class="race-card" style="border-bottom: 4px solid #E8002D;">
+                        <div class="race-date">04-06 Грудня</div>
+                        <h3 class="race-name" style="color: white;">Гран-прі Абу-Дабі</h3>
+                        <p class="race-track" style="color: #a0a0a0;">Яс-Маріна</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="padding: 30px; text-align: center; color: #555; font-size: 14px; background-color: #111; border-top: 1px solid #2a2a30;">
+        <p>&copy; 2026 F1 Tracker. Всі права захищені.</p>
+    </footer>
+</body>
+</html>
